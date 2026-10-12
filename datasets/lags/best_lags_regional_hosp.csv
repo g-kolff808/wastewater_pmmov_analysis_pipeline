@@ -1,0 +1,28 @@
+region,lag,correlation,signal
+Auckland,2,0.6564969083248114,n_flow
+Auckland,6,0.2675625608403744,n_pmmov
+Auckland,2,0.682156533030686,sars
+Bay of Plenty,1,0.6568870631878081,n_flow
+Bay of Plenty,0,0.08117380357222169,n_pmmov
+Bay of Plenty,1,0.6538685086402272,sars
+Canterbury,1,0.8421388056290982,n_flow
+Canterbury,6,0.005276381483415422,n_pmmov
+Canterbury,2,0.7253378982647352,sars
+Manawatu-Whanganui,3,0.5456280405212066,n_flow
+Manawatu-Whanganui,6,0.1951170631059134,n_pmmov
+Manawatu-Whanganui,3,0.5325562634979156,sars
+Northland,1,0.30405998626814545,n_flow
+Northland,1,0.01815683182294306,n_pmmov
+Northland,2,0.30284797142433967,sars
+Otago,2,0.4725821494917587,n_flow
+Otago,5,0.16751276445890428,n_pmmov
+Otago,4,0.4650568638681878,sars
+Taranaki,3,0.6496426359915428,n_flow
+Taranaki,1,0.3024676722772937,n_pmmov
+Taranaki,3,0.645593542013574,sars
+Waikato,0,0.533216098872967,n_flow
+Waikato,6,0.05905047450659892,n_pmmov
+Waikato,0,0.49460473576232894,sars
+Wellington,1,0.7398487252387206,n_flow
+Wellington,6,0.2202955097079946,n_pmmov
+Wellington,1,0.7395360169709684,sars

@@ -1,0 +1,28 @@
+region,signal,correlation
+Auckland,Raw SARS (GC/L),0.5819809812885506
+Auckland,Flow-normalised,0.5590581620096503
+Auckland,PMMoV-normalised,-0.032596903893101645
+Bay of Plenty,Raw SARS (GC/L),0.5829554849713814
+Bay of Plenty,Flow-normalised,0.5944284115197505
+Bay of Plenty,PMMoV-normalised,0.08117380357222169
+Canterbury,Raw SARS (GC/L),0.628088034158987
+Canterbury,Flow-normalised,0.7628685170960999
+Canterbury,PMMoV-normalised,-0.016125113780336122
+Manawatu-Whanganui,Raw SARS (GC/L),0.38581697985469476
+Manawatu-Whanganui,Flow-normalised,0.4163501979305818
+Manawatu-Whanganui,PMMoV-normalised,-0.10325365757436775
+Northland,Raw SARS (GC/L),0.2512318862340696
+Northland,Flow-normalised,0.23086419046815396
+Northland,PMMoV-normalised,2.4427154536593254e-4
+Otago,Raw SARS (GC/L),0.3431276954378457
+Otago,Flow-normalised,0.37162572100203073
+Otago,PMMoV-normalised,0.04403764060220133
+Taranaki,Raw SARS (GC/L),0.5658555579061257
+Taranaki,Flow-normalised,0.5836941648188894
+Taranaki,PMMoV-normalised,0.28834827953048786
+Waikato,Raw SARS (GC/L),0.49460473576232894
+Waikato,Flow-normalised,0.533216098872967
+Waikato,PMMoV-normalised,0.01124734003954282
+Wellington,Raw SARS (GC/L),0.6630298522036909
+Wellington,Flow-normalised,0.67502757116452
+Wellington,PMMoV-normalised,0.051295976099231186
